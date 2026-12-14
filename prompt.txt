@@ -1,0 +1,1 @@
+Build a fresh make.fun bounty entry: the funniest one-line excuse for being late, 1-140 characters, written by main.py to /output/entry.txt.
